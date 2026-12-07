@@ -1,73 +1,34 @@
-# Olá, eu sou o Guilherme (Bazon)! 👋
+# Guilherme Bazon Garcia Neves
 
-Sou um desenvolvedor focado em **Backend** e arquitetura de software. Minha paixão é construir a lógica que faz as coisas funcionarem "nos bastidores", criando APIs robustas e resolvendo problemas complexos.
+Desenvolvimento backend · APIs REST · Banco de dados · Infraestrutura
 
-Atualmente, concilio minha formação técnica com projetos pessoais, buscando oportunidades na área.
+Sou desenvolvedor em início de carreira, com formação técnica em Desenvolvimento de Sistemas pelo SENAI-SP e ingresso em Ciência da Computação na Uni-FACEF previsto para 2027. Tenho interesse especial em backend, Linux, automação e infraestrutura de software.
 
----
+## Projetos em destaque
 
-### 🎓 Formação e Idiomas
+| Projeto | Descrição | Tecnologias |
+| --- | --- | --- |
+| [ContractFlow](https://github.com/GuiBazon/contractflow) | TCC em equipe: gestão de contratos, recebíveis e documentos com OCR. Atuação no backend. | Node.js, Express, MySQL, Docker, Python |
+| [mAPPa+](https://github.com/GuiBazon/mAPPa-plus) | Backend para acompanhamento da progressão e das conquistas escoteiras; projeto em desenvolvimento. | TypeScript, Express, PostgreSQL, Jest |
+| [Carômetro Digital](https://github.com/GuiBazon/carometro) | Projeto acadêmico de gestão escolar com aplicações web, mobile e backend. | Node.js, React, React Native |
+| [IAP — Grand Prix SENAI](https://github.com/GuiBazon/grand-prix) | Protótipo de gestão de demandas de acessibilidade desenvolvido em competição. | JavaScript, HTML, CSS |
 
-* 📚 **Técnico em Desenvolvimento de Sistemas** | SENAI (Cursando 2º ano)
-* 🏫 **Ensino Médio** | SESI (Cursando 3º ano)
-* 📖 **Inglês Avançado** (Fluente em conversação e leitura técnica)
+## Tecnologias
 
----
+- **Backend:** Node.js, Express, JavaScript, TypeScript, PHP e Python.
+- **Dados:** MySQL, PostgreSQL e modelagem relacional.
+- **Ferramentas:** Git, GitHub, Docker, Linux e Postman.
+- **Complementar:** React, React Native, HTML e CSS.
 
-### 🧠 Soft Skills & Diferenciais
-* **Autodidata:** Aprendo novas tecnologias rapidamente por conta própria.
-* **Pensamento Analítico:** Habilidade afiada com lógica (reforçada pelo Xadrez ♟️).
-* **Problem Solving:** Foco em buscar soluções eficientes e arquitetura limpa.
+## Formação e atividades
 
----
+- SENAI-SP — Técnico em Desenvolvimento de Sistemas (2026).
+- SESI-SP — Ensino Médio (2026).
+- Uni-FACEF — Ciência da Computação (ingresso previsto para 2027).
+- Participação na São Paulo Skills (Tecnologias Web) e no Grand Prix SENAI.
 
-### 🛠️ Tecnologias e Ferramentas
+## Contato
 
-**Backend & Lógica (Foco Principal):**
-<div style="display: inline_block"><br>
-  <img align="center" alt="Gui-PHP" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg">
-  <img align="center" alt="Gui-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Gui-Node" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
-  <img align="center" alt="Gui-SQL" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
-</div>
+Franca, SP, Brasil · Aberto a oportunidades de início de carreira em tecnologia.
 
-<br>
-
-**Frontend (Conhecimentos Complementares):**
-<div style="display: inline_block"><br>
-  <img align="center" alt="Gui-TS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg">
-  <img align="center" alt="Gui-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Gui-react" height="30" width="40" 
-src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Gui-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Gui-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-</div>
-
-<br>
-
-**Ferramentas & Ambiente:**
-<div style="display: inline_block"><br>
-  <img align="center" alt="Gui-Git" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
-  <img align="center" alt="Gui-Linux" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg">
-  <img align="center" alt="Gui-VSCode" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg">
-</div>
-
----
-
-### ⚡ Bastidores & Setup
-* 🐧 **Linux Enthusiast:** Uso **Ubuntu** para desenvolvimento e produtividade.
-* 🎧 **Movido a Música:** Programo ouvindo de tudo, mas o **Rock** é o combustível principal.
-* 🎹 **Músico:** Toco **Acordeon** nas horas vagas.
-
----
-
-# 📫 Contato
-[![Gmail Badge](https://img.shields.io/badge/-Gmail-c14438?style=flat-square&logo=Gmail&logoColor=white)](mailto:gbazon25@gmail.com)
-[![LinkedIn Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/guilhermebazon/)
-[![Instagram Badge](https://img.shields.io/badge/-Instagram-E4405F?style=flat-square&logo=Instagram&logoColor=white)](https://www.instagram.com/guibazon)
-
----
-
-[![GitLab Badge](https://img.shields.io/badge/-GitLab-fc6d26?style=flat-square&logo=GitLab&logoColor=white)](https://gitlab.com/GBazon)
-
-(Meus projetos acadêmicos e atividades diárias do SENAI estão centralizados no meu GitLab.)
+[LinkedIn](https://www.linkedin.com/in/guilhermebazon/) · [GitLab](https://gitlab.com/GBazon)
