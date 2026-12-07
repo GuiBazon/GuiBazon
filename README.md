@@ -20,8 +20,6 @@ Gosto de entender o que acontece por trás de uma aplicação: como os dados cir
 
 Meu foco está no desenvolvimento **backend**, especialmente APIs, bancos de dados relacionais e integração entre sistemas. Também estudo Linux, automação, infraestrutura e DevOps.
 
-Atualmente busco minha primeira oportunidade profissional na área de tecnologia.
-
 ## Tech stack
 
 **Backend e bancos de dados**
